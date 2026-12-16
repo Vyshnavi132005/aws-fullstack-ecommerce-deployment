@@ -1,4 +1,4 @@
-# AWS Full-Stack Web Application Deployment
+# aws-cloud-native-web-application
 
 A hands-on AWS project demonstrating the deployment of a web application using a three-tier architecture:
 
